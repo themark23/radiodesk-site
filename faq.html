@@ -46,10 +46,10 @@
     },
     {
       "@type": "Question",
-      "name": "Which version of RadioDesk should I download — Intel or Apple Silicon?",
+      "name": "Will RadioDesk run on my Mac?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Click the Apple menu and choose About This Mac. If you see Apple M1, M2, M3, or M4 under Chip, download the Apple Silicon version. If you see Intel under Processor, download the Intel version."
+        "text": "RadioDesk runs on Apple Silicon Macs (M1 or later) with macOS 14 Sonoma or later. Click the Apple menu and choose About This Mac: if you see Apple M1 or later under Chip, download the Apple Silicon version. Macs with an Intel processor can't run the current version."
       }
     },
     {
@@ -161,7 +161,7 @@
       "name": "What is the artist look-up, and what does it send over the internet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On any song row, the notes button can look up where the artist is from, their latest and upcoming releases, a short bio, recent stories and interviews, and tour-date links. It is off until you turn it on. When it's on, only the artist name and song title are sent — nothing about you, your library or your show. Facts come from MusicBrainz and Wikipedia; headlines come from Stereogum and the Dallas Observer. Results are saved on your Mac, so a song you play often is only looked up about once a week. Everything else in RadioDesk works without an internet connection."
+        "text": "Click Prep on any song row to look up where the artist is from, their latest and upcoming releases, a short bio, recent stories and interviews, and tour-date links. It is off until you turn it on. When it's on, only the artist name and song title are sent — nothing about you, your library or your show. Facts come from Apple Music, the artist's own Bandcamp page and Wikipedia, all free with no account; headlines come from Stereogum and the Dallas Observer. Every song in an open show is looked up in the background, so it's ready before you record. Results are saved on your Mac, so a song you play often is only looked up about once a week. Everything else in RadioDesk works without an internet connection."
       }
     },
     {
@@ -169,7 +169,7 @@
       "name": "The artist info is wrong or missing. Why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The facts come from volunteer-edited sources, so brand-new and very local acts are sometimes missing or thin, and details can be out of date. If more than one artist shares a name, RadioDesk asks which one you mean instead of guessing — use Wrong artist? to choose again. Headlines are matched by name, so check the date and that the story is about your artist. Treat everything as a starting point and double-check before you say it on air."
+        "text": "Brand-new and very local acts are sometimes missing or thin, and details can be out of date. When RadioDesk only matches the artist's name, it asks \"Is this them?\" instead of guessing, and remembers your answer. Headlines are matched by name, so check the date and that the story is about your artist. Treat everything as a starting point and double-check before you say it on air."
       }
     },
     {
@@ -177,7 +177,7 @@
       "name": "Can RadioDesk show upcoming concerts in my city?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Set your market in the notes popup (for example, Dallas Fort Worth) and RadioDesk adds a one-click search for that artist's shows near you, plus a tour-dates link. These open in your web browser. There are also one-click searches for the artist on Stereogum, Pitchfork, SPIN, the Dallas Observer, D Magazine and Bandsintown."
+        "text": "Set your market in the Show Prep window (for example, Dallas Fort Worth) and RadioDesk adds a one-click search for that artist's shows near you, plus a tour-dates link. These open in your web browser. There are also one-click searches for the artist on Stereogum, Pitchfork, SPIN, the Dallas Observer, D Magazine and Bandsintown."
       }
     }
   ]
@@ -327,10 +327,10 @@
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">
-        <span class="faq-q-text">Which version should I download — Intel or Apple Silicon?</span>
+        <span class="faq-q-text">Will RadioDesk run on my Mac?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a">Click <strong>Apple menu → About This Mac</strong>. If you see <strong>Apple M1, M2, M3, or M4</strong> under Chip, download the Apple Silicon version. If you see <strong>Intel</strong> under Processor, download the Intel version.</div>
+      <div class="faq-a">RadioDesk runs on Apple Silicon Macs (M1 or later) with macOS 14 Sonoma or later. Click <strong>Apple menu → About This Mac</strong>: if you see <strong>Apple M1</strong> or later under Chip, download the Apple Silicon version. Macs with an Intel processor can't run the current version.</div>
     </div>
 
     <div class="faq-item">
@@ -556,7 +556,7 @@
         <span class="faq-q-text">What is the artist look-up, and what does it send over the internet?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a">On any song row, the notes button can look up where the artist is from, their latest and upcoming releases, a short bio, recent stories and interviews, and tour-date links. It is off until you turn it on. When it's on, only the artist name and song title are sent — nothing about you, your library or your show. Facts come from MusicBrainz and Wikipedia; headlines come from Stereogum and the Dallas Observer. Results are saved on your Mac, so a song you play often is only looked up about once a week. Everything else in RadioDesk works without an internet connection.</div>
+      <div class="faq-a">Click Prep on any song row to look up where the artist is from, their latest and upcoming releases, a short bio, recent stories and interviews, and tour-date links. It is off until you turn it on. When it's on, only the artist name and song title are sent — nothing about you, your library or your show. Facts come from Apple Music, the artist's own Bandcamp page and Wikipedia, all free with no account; headlines come from Stereogum and the Dallas Observer. Every song in an open show is looked up in the background, so it's ready before you record. Results are saved on your Mac, so a song you play often is only looked up about once a week. Everything else in RadioDesk works without an internet connection.</div>
     </div>
 
     <div class="faq-item">
@@ -564,7 +564,7 @@
         <span class="faq-q-text">The artist info is wrong or missing. Why?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a">The facts come from volunteer-edited sources, so brand-new and very local acts are sometimes missing or thin, and details can be out of date. If more than one artist shares a name, RadioDesk asks which one you mean instead of guessing — use Wrong artist? to choose again. Headlines are matched by name, so check the date and that the story is about your artist. Treat everything as a starting point and double-check before you say it on air.</div>
+      <div class="faq-a">Brand-new and very local acts are sometimes missing or thin, and details can be out of date. When RadioDesk only matches the artist's name, it asks &ldquo;Is this them?&rdquo; instead of guessing, and remembers your answer. Headlines are matched by name, so check the date and that the story is about your artist. Treat everything as a starting point and double-check before you say it on air.</div>
     </div>
 
     <div class="faq-item">
@@ -572,7 +572,7 @@
         <span class="faq-q-text">Can RadioDesk show upcoming concerts in my city?</span>
         <span class="faq-icon">+</span>
       </button>
-      <div class="faq-a">Set your market in the notes popup (for example, Dallas Fort Worth) and RadioDesk adds a one-click search for that artist's shows near you, plus a tour-dates link. These open in your web browser. There are also one-click searches for the artist on Stereogum, Pitchfork, SPIN, the Dallas Observer, D Magazine and Bandsintown.</div>
+      <div class="faq-a">Set your market in the Show Prep window (for example, Dallas Fort Worth) and RadioDesk adds a one-click search for that artist's shows near you, plus a tour-dates link. These open in your web browser. There are also one-click searches for the artist on Stereogum, Pitchfork, SPIN, the Dallas Observer, D Magazine and Bandsintown.</div>
     </div>
   </section>
 
